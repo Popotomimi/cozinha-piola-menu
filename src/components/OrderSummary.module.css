@@ -1,0 +1,91 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.name {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.qty {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.subtotal {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  min-width: 60px;
+  text-align: right;
+}
+
+.empty {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-xl);
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.6;
+  margin-bottom: var(--spacing-md);
+}
+
+.totalSection {
+  border-top: 2px solid var(--color-yellow);
+  padding-top: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.totalLabel {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.totalValue {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-yellow);
+}
+
+.totalFinal {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-yellow);
+  letter-spacing: 0.5px;
+}

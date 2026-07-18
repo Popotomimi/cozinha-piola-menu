@@ -1,0 +1,25 @@
+.productsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.extrasList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.nextArea {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--spacing-sm);
+}
+
+@media (min-width: 768px) {
+  .productsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+  }
+}

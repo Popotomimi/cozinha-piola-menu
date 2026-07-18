@@ -1,0 +1,22 @@
+@import './reset.css';
+@import './variables.css';
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-wine);
+  color: var(--color-white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: var(--color-green);
+  color: var(--color-white);
+}

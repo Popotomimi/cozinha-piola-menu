@@ -1,0 +1,5 @@
+.price {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  color: var(--color-yellow);
+}

@@ -1,0 +1,16 @@
+.footer {
+  text-align: center;
+  padding: var(--spacing-lg) var(--spacing-md);
+  background-color: var(--color-wine);
+  border-top: 2px solid var(--color-yellow);
+}
+
+.text {
+  font-size: 0.875rem;
+}
+
+.thanks {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: var(--spacing-xs);
+}

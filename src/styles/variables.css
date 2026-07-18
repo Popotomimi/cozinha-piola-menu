@@ -1,0 +1,40 @@
+:root {
+  /* Primary Colors */
+  --color-wine: #4B0F14;
+  --color-green: #2D7D46;
+  --color-yellow: #E3A61A;
+
+  /* Neutral Colors */
+  --color-white: #FFFFFF;
+  --color-gray-light: #F5F5F5;
+  --color-gray-dark: #333333;
+
+  /* Typography */
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Bebas Neue', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.3);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+
+  /* Container */
+  --container-max-width: 1200px;
+
+  /* Breakpoints (used in media queries directly) */
+}
